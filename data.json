@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T18:08:15.540Z",
+  "generatedAt": "2026-12-03T19:55:50.520Z",
   "sources": {
     "rss": "https://developer.apple.com/news/releases/rss/releases.rss",
     "gdmf": "https://gdmf.apple.com/v2/pmv",
@@ -10,7 +10,7 @@
     "sources": [
       "gdmf"
     ],
-    "at": "2026-12-02T18:08:15.540Z",
+    "at": "2026-12-03T19:55:50.520Z",
     "note": "以上数据源本次抓取失败，对应部分沿用上一份 data.json，其余部分为本次实时抓取"
   },
   "latest": {
@@ -690,8 +690,8 @@
     }
   ],
   "kev": {
-    "catalogVersion": "2026.11.30",
-    "catalogDate": "2026-11-30",
+    "catalogVersion": "2026.12.03",
+    "catalogDate": "2026-12-03",
     "windowDays": 90,
     "totalApple": 96,
     "recent": [
