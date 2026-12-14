@@ -7,6 +7,13 @@
   <id>urn:ios-radar:feed</id>
   <author><name>iOS 更新雷达</name></author>
   <entry>
+    <title>iOS 27.3 (24C69)</title>
+    <id>urn:ios-radar:24C69</id>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <link href="https://example.com/"/>
+    <summary>iOS 27.3（build 24C69）于 2026-12-14 发布。</summary>
+  </entry>
+  <entry>
     <title>iOS 27.2.1 (24B156)</title>
     <id>urn:ios-radar:24B156</id>
     <updated>2026-11-09T00:00:00Z</updated>
