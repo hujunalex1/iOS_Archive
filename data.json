@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T14:55:01.222Z",
+  "generatedAt": "2026-12-22T20:47:05.457Z",
   "sources": {
     "rss": "https://developer.apple.com/news/releases/rss/releases.rss",
     "gdmf": "https://gdmf.apple.com/v2/pmv",
@@ -10,7 +10,7 @@
     "sources": [
       "gdmf"
     ],
-    "at": "2026-12-22T14:55:01.222Z",
+    "at": "2026-12-22T20:47:05.457Z",
     "note": "以上数据源本次抓取失败，对应部分沿用上一份 data.json，其余部分为本次实时抓取"
   },
   "latest": {
@@ -708,11 +708,17 @@
     }
   ],
   "kev": {
-    "catalogVersion": "2026.12.18",
-    "catalogDate": "2026-12-18",
+    "catalogVersion": "2026.12.22",
+    "catalogDate": "2026-12-22",
     "windowDays": 90,
-    "totalApple": 98,
+    "totalApple": 99,
     "recent": [
+      {
+        "cve": "CVE-2026-145459",
+        "product": "iOS and iPadOS",
+        "dateAdded": "2026-12-22",
+        "ransomware": false
+      },
       {
         "cve": "CVE-2022-32793",
         "product": "Multiple Products",
