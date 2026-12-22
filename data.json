@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T17:50:08.653Z",
+  "generatedAt": "2026-12-22T00:23:54.813Z",
   "sources": {
     "rss": "https://developer.apple.com/news/releases/rss/releases.rss",
     "gdmf": "https://gdmf.apple.com/v2/pmv",
@@ -10,7 +10,7 @@
     "sources": [
       "gdmf"
     ],
-    "at": "2026-12-21T17:50:08.653Z",
+    "at": "2026-12-22T00:23:54.813Z",
     "note": "以上数据源本次抓取失败，对应部分沿用上一份 data.json，其余部分为本次实时抓取"
   },
   "latest": {
@@ -568,6 +568,18 @@
     }
   ],
   "releases": [
+    {
+      "version": "27.3.1",
+      "build": "24C101",
+      "date": "2026-12-21",
+      "kind": "patch"
+    },
+    {
+      "version": "18.7.13",
+      "build": "22H401",
+      "date": "2026-12-21",
+      "kind": "patch"
+    },
     {
       "version": "27.3",
       "build": "24C69",

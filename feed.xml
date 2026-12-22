@@ -3,9 +3,23 @@
   <title>iOS 更新雷达</title>
   <link href="https://example.com/"/>
   <link rel="self" href="https://example.com/feed.xml"/>
-  <updated>2026-12-21T00:00:00Z</updated>
+  <updated>2026-12-22T00:00:00Z</updated>
   <id>urn:ios-radar:feed</id>
   <author><name>iOS 更新雷达</name></author>
+  <entry>
+    <title>iOS 27.3.1 (24C101)</title>
+    <id>urn:ios-radar:24C101</id>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <link href="https://example.com/"/>
+    <summary>iOS 27.3.1（build 24C101）于 2026-12-21 发布。</summary>
+  </entry>
+  <entry>
+    <title>iOS 18.7.13 (22H401)</title>
+    <id>urn:ios-radar:22H401</id>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <link href="https://example.com/"/>
+    <summary>iOS 18.7.13（build 22H401）于 2026-12-21 发布。</summary>
+  </entry>
   <entry>
     <title>iOS 27.3 (24C69)</title>
     <id>urn:ios-radar:24C69</id>
